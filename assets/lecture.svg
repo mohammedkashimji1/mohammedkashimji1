@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 294" width="1100" height="294" role="img">
+<title>CogniStream · Transcript-based help for video lectures</title>
+<defs><clipPath id="frame"><rect width="1100" height="294" rx="24"/></clipPath>
+<linearGradient id="paper" x2="1" y2=".6"><stop offset="0" stop-color="#d9f7ec" stop-opacity="1"/><stop offset="1" stop-color="#aee2ee" stop-opacity="1"/></linearGradient><pattern id="dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#275867" opacity=".22"/></pattern></defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.mono{font-family:Consolas,'Liberation Mono',monospace}
+
+.progress{animation:play 10s linear infinite}
+@keyframes play{0%{transform:translateX(-65px)}50%,87%{transform:translateX(95px)}100%{transform:translateX(125px)}}
+.help{animation:prompt 10s ease-in-out infinite}
+@keyframes prompt{0%,43%,95%,100%{transform:translateY(14px);opacity:0}51%,87%{transform:none;opacity:1}}
+.signal{stroke-dasharray:12 95;animation:send 2.3s linear infinite}
+@keyframes send{to{stroke-dashoffset:-214}}
+.pulse{animation:beat 2.3s infinite alternate}
+@keyframes beat{to{opacity:.35}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1100" height="294" fill="url(#paper)"/>
+<path d="M450 0H1100V294H450Z" fill="url(#dot)"/>
+<g fill="#0b293e"><text x="44" y="64" class="mono" font-size="18" letter-spacing="2">01 / ADAPTIVE LEARNING</text>
+<text x="40" y="146" font-size="66" font-weight="bold" letter-spacing="-3">CogniStream</text>
+<text x="44" y="198" font-size="26">Help at the moment a</text><text x="44" y="232" font-size="26">lecture gets tricky.</text></g>
+<rect x="514" y="35" width="449" height="245" fill="#386980" opacity=".25" rx="19"/>
+<rect x="505" y="24" width="450" height="245" fill="#0c243e" rx="19"/>
+<g transform="translate(0 -11) scale(1 .94)">
+<path d="M581 91L676 63M581 91L676 119M581 91L676 175M581 91L676 231M581 147L676 63M581 147L676 119M581 147L676 175M581 147L676 231M581 203L676 63M581 203L676 119M581 203L676 175M581 203L676 231M676 63L771 91M676 63L771 147M676 63L771 203M676 119L771 91M676 119L771 147M676 119L771 203M676 175L771 91M676 175L771 147M676 175L771 203M676 231L771 91M676 231L771 147M676 231L771 203M771 91L862 147M771 147L862 147M771 203L862 147" fill="none" stroke="#306485" stroke-width="1.6"/>
+<path d="M581 91L676 63M581 91L676 119M581 91L676 175M581 91L676 231M581 147L676 63M581 147L676 119M581 147L676 175M581 147L676 231M581 203L676 63M581 203L676 119M581 203L676 175M581 203L676 231M676 63L771 91M676 63L771 147M676 63L771 203M676 119L771 91M676 119L771 147M676 119L771 203M676 175L771 91M676 175L771 147M676 175L771 203M676 231L771 91M676 231L771 147M676 231L771 203M771 91L862 147M771 147L862 147M771 203L862 147" fill="none" stroke="#89eacd" stroke-width="2.4" class="signal"/>
+<circle cx="581" cy="91" r="16" fill="#9aeedb" opacity=".12"/><circle class="pulse" style="animation-delay:-0s" cx="581" cy="91" r="9" fill="#9aeedb"/><circle cx="581" cy="147" r="16" fill="#9aeedb" opacity=".12"/><circle class="pulse" style="animation-delay:-0.34s" cx="581" cy="147" r="9" fill="#9aeedb"/><circle cx="581" cy="203" r="16" fill="#9aeedb" opacity=".12"/><circle class="pulse" style="animation-delay:-0.68s" cx="581" cy="203" r="9" fill="#9aeedb"/><circle cx="676" cy="63" r="16" fill="#9aeedb" opacity=".12"/><circle class="pulse" style="animation-delay:-1.02s" cx="676" cy="63" r="9" fill="#afdafa"/><circle cx="676" cy="119" r="16" fill="#9aeedb" opacity=".12"/><circle class="pulse" style="animation-delay:-1.36s" cx="676" cy="119" r="9" fill="#afdafa"/><circle cx="676" cy="175" r="16" fill="#9aeedb" opacity=".12"/><circle class="pulse" style="animation-delay:-1.7000000000000002s" cx="676" cy="175" r="9" fill="#afdafa"/><circle cx="676" cy="231" r="16" fill="#9aeedb" opacity=".12"/><circle class="pulse" style="animation-delay:-2.04s" cx="676" cy="231" r="9" fill="#afdafa"/><circle cx="771" cy="91" r="16" fill="#9aeedb" opacity=".12"/><circle class="pulse" style="animation-delay:-2.3800000000000003s" cx="771" cy="91" r="9" fill="#afdafa"/><circle cx="771" cy="147" r="16" fill="#9aeedb" opacity=".12"/><circle class="pulse" style="animation-delay:-2.72s" cx="771" cy="147" r="9" fill="#afdafa"/><circle cx="771" cy="203" r="16" fill="#9aeedb" opacity=".12"/><circle class="pulse" style="animation-delay:-3.06s" cx="771" cy="203" r="9" fill="#afdafa"/><circle cx="862" cy="147" r="16" fill="#9aeedb" opacity=".12"/><circle class="pulse" style="animation-delay:-3.4000000000000004s" cx="862" cy="147" r="9" fill="#ffbb86"/></g>
+<path d="M538 235v14m7-14v14" stroke="white" stroke-width="4"/>
+<path d="M566 242H925" stroke="#335873" stroke-width="5" stroke-linecap="round"/>
+<svg x="566" y="233" width="362" height="18" overflow="hidden"><g class="progress"><path d="M-130 9H182" stroke="#8ef0d4" stroke-width="5"/><circle cx="182" cy="9" r="7" fill="white"/></g></svg>
+<g class="help"><rect x="766" y="136" width="302" height="78" rx="15" fill="#06273b" opacity=".18"/><rect x="766" y="129" width="302" height="78" rx="15" fill="#ffcfac"/>
+<path d="M798 148Q797 165 781 167Q797 169 798 186Q799 169 815 167Q799 165 798 148" fill="#953e2b"/>
+<text x="823" y="176" font-size="22" fill="#16293a" font-weight="bold">Help me understand</text></g>
+</g></svg>
