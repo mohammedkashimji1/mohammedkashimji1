@@ -22,7 +22,9 @@ What if you could ask for help without figuring out how to phrase the question? 
 
 **Adaptive traffic lights** · Computer vision team project
 
-We used Python and OpenCV to count vehicles and adjust green-light timing based on traffic density. One question stuck with me. If a camera spots the same bus in ten frames, how many buses did it see? [Read my note on precision and recall ↗](https://github.com/mohammedkashimji1/mohammedkashimji1/blob/main/notes/2026-12.md)
+We used Python and OpenCV to count vehicles and adjust green-light timing based on traffic density. A single bus can appear in ten frames, so counting detections alone can make a quiet road look busy. [Read my note on precision and recall ↗](https://github.com/mohammedkashimji1/mohammedkashimji1/blob/main/notes/2026-12.md)
+
+<a href="https://github.com/mohammedkashimji1/metamark"><img src="./assets/labels.svg" width="100%" alt="MetaMark · A scanner checks net quantity, MRP and country of origin on a package"></a>
 
 **[MetaMark ↗](https://github.com/mohammedkashimji1/metamark)** · QA & DevOps
 
@@ -42,8 +44,6 @@ Our team built a tool that checks online product listings for missing declaratio
 
 </details>
 
-### GitHub activity
-
-<a href="https://github.com/mohammedkashimji1?tab=overview#js-contribution-activity"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedkashimji1&amp;bg_color=0a2036&amp;color=bbdffb&amp;line=97eedc&amp;point=ffceaa&amp;area=true&amp;area_color=2d847f&amp;hide_border=true&amp;radius=16&amp;hide_title=true" alt="Recent public contributions on GitHub"></a>
+<a href="https://github.com/mohammedkashimji1#js-contribution-activity-description"><img width="100%" src="./assets/activity.svg" alt="View my GitHub contribution calendar"></a>
 
 <p align="center"><a href="https://mohammed-kashimji.vercel.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/mohammedkashimji/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:mohammedkashimji22@gmail.com">Email me</a></p>
