@@ -8,6 +8,10 @@ I’m a final-year **Computer Science (AI & ML)** student at Anjuman Institute o
 
 I’m looking for **internships and graduate roles** in applied AI and software engineering. [View my résumé ↗](https://mohammed-kashimji.vercel.app/Mohammed-Kashimji.pdf)
 
+### GitHub streak
+
+<a href="https://github.com/mohammedkashimji1#js-contribution-activity-description"><img width="100%" src="https://streak-stats.demolab.com/?user=mohammedkashimji1&amp;background=0B2138&amp;border=244961&amp;stroke=34566C&amp;ring=95EEDB&amp;fire=FFB880&amp;currStreakNum=FFF9EE&amp;sideNums=FFF9EE&amp;currStreakLabel=95EEDB&amp;sideLabels=BBDFFB&amp;dates=C4DCE6&amp;border_radius=14&amp;card_width=850&amp;card_height=190" alt="Current and longest GitHub contribution streaks in days, and total contributions"></a>
+
 ### Selected work
 
 <a href="https://github.com/mohammedkashimji1/Cognistream/tree/jawwad/cognistream"><img src="./assets/lecture.svg" width="100%" alt="CogniStream · An animated lecture player with a neural network and a Help me understand prompt"></a>
