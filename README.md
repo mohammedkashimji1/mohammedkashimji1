@@ -8,6 +8,20 @@ I’m a final-year **Computer Science (AI & ML)** student at Anjuman Institute o
 
 I’m looking for **internships and graduate roles** in applied AI and software engineering. [View my résumé ↗](https://mohammed-kashimji.vercel.app/Mohammed-Kashimji.pdf)
 
+### [Try my projects in your browser ↗](https://mohammedkashimji1.github.io/projects/)
+
+| Live demo | What to try |
+| --- | --- |
+| [Batchleaf ↗](https://mohammedkashimji1.github.io/projects/batchleaf/) | Run a café shift, sell portions and see which ingredients run low. |
+| [CausalGrid ↗](https://mohammedkashimji1.github.io/projects/causalgrid/) | Adjust a cooling valve and trace its effect on a server rack. |
+| [TicketHarbor ↗](https://mohammedkashimji1.github.io/projects/ticketharbor/) | Route a ticket, inspect its sources and review the suggested reply. |
+| [VoltPulse DGA ↗](https://mohammedkashimji1.github.io/projects/volt-pulse-dga/) | Compare transformer oil samples and explore fault patterns. |
+| [BenchGuide ↗](https://mohammedkashimji1.github.io/projects/benchguide/) | Decode resistor bands, search a lab manual and test your recall. |
+| [ProofWeave ↗](https://mohammedkashimji1.github.io/projects/proofweave/) | Compare fictional records and trace each discrepancy to its source. |
+| [ThermoTrace GxP ↗](https://mohammedkashimji1.github.io/projects/thermo-trace-gxp/) | Compare logger readings with a simulated vial during a temperature change. |
+| [NephroShield ↗](https://mohammedkashimji1.github.io/projects/nephro-shield/) | Compare model estimates and explore five fictional handoff cases. |
+| [Crossover Lab ↗](https://mohammedkashimji1.github.io/crossover-lab/) | Change the trading rule and compare returns after fees. |
+
 ### GitHub streak
 
 <a href="https://github.com/mohammedkashimji1#js-contribution-activity-description"><img width="100%" src="https://streak-stats.demolab.com/?user=mohammedkashimji1&amp;background=0B2138&amp;border=244961&amp;stroke=34566C&amp;ring=95EEDB&amp;fire=FFB880&amp;currStreakNum=FFF9EE&amp;sideNums=FFF9EE&amp;currStreakLabel=95EEDB&amp;sideLabels=BBDFFB&amp;dates=C4DCE6&amp;border_radius=14&amp;card_width=850&amp;card_height=190" alt="Current and longest GitHub contribution streaks in days, and total contributions"></a>
