@@ -34,6 +34,14 @@ We used Python and OpenCV to count vehicles and adjust green-light timing based 
 
 Our team built a tool that checks online product listings for missing declarations, such as net quantity and country of origin. I set up GitHub Actions for the frontend and backend, wrote QA scenarios and documented deployment.
 
+<a href="https://mohammedkashimji1.github.io/crossover-lab/"><img src="./assets/crossover-lab.svg" width="100%" alt="Crossover Lab · The 20-day and 50-day moving averages cross on a simulated price series"></a>
+
+**[Crossover Lab ↗](https://github.com/mohammedkashimji1/crossover-lab)** · ALPHANUMERIQ internship assignment
+
+Can a trade lose money when the sale price is higher than the purchase price? One simulated Microsoft trade gained $169.19 before fees and lost $30.78 after them. The Python backtester tracks both sides of each trade. The interactive demo uses synthetic prices so you can change fees and compare the results with buying and holding.
+
+`Python` `pandas` `Matplotlib` `JavaScript` · [Try the simulator ↗](https://mohammedkashimji1.github.io/crossover-lab/)
+
 [Explore more projects ↗](https://mohammed-kashimji.vercel.app/#work) &nbsp; · &nbsp; [Browse my repositories](https://github.com/mohammedkashimji1?tab=repositories)
 
 <details>
