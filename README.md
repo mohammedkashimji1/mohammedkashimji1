@@ -12,6 +12,7 @@ I’m looking for **internships and graduate roles** in applied AI and software 
 
 | Live demo | What to try |
 | --- | --- |
+| [EnterpriseOS ↗](https://enterpriseos-mk.vercel.app/) | Switch roles, reserve parts for a build and dispatch a customer order. |
 | [Batchleaf ↗](https://mohammedkashimji1.github.io/projects/batchleaf/) | Run a café shift, sell portions and see which ingredients run low. |
 | [CausalGrid ↗](https://mohammedkashimji1.github.io/projects/causalgrid/) | Adjust a cooling valve and trace its effect on a server rack. |
 | [TicketHarbor ↗](https://mohammedkashimji1.github.io/projects/ticketharbor/) | Route a ticket, inspect its sources and review the suggested reply. |
