@@ -57,6 +57,14 @@ Can a trade lose money when the sale price is higher than the purchase price? On
 
 `Python` `pandas` `Matplotlib` `JavaScript` · [Try the simulator ↗](https://mohammedkashimji1.github.io/crossover-lab/)
 
+<a href="https://enterpriseos-mk.vercel.app/"><img src="./assets/enterpriseos.svg" width="100%" alt="EnterpriseOS · A conveyor carries boxed orders from a factory to a delivery truck"></a>
+
+**[EnterpriseOS ↗](https://github.com/mohammedkashimji1/EnterpriseOS)** · Manufacturing ERP
+
+How many chairs can a factory promise a customer today? With 950 casters in stock, 50 reserved and five needed per chair, the answer is 180. I built EnterpriseOS to help sales and production teams work from the same inventory records. In the demo, you can switch between seven roles, reserve parts and follow an order through dispatch and GST billing.
+
+`Next.js` `TypeScript` `FastAPI` `SQLite` `PostgreSQL` · [Try the live demo ↗](https://enterpriseos-mk.vercel.app/)
+
 [Explore more projects ↗](https://mohammed-kashimji.vercel.app/#work) &nbsp; · &nbsp; [Browse my repositories](https://github.com/mohammedkashimji1?tab=repositories)
 
 <details>
