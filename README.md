@@ -61,7 +61,7 @@ Can a trade lose money when the sale price is higher than the purchase price? On
 
 **[EnterpriseOS ↗](https://github.com/mohammedkashimji1/EnterpriseOS)** · Manufacturing ERP
 
-How many chairs can a factory promise a customer today? With 950 casters in stock, 50 reserved and five needed per chair, the answer is 180. I built EnterpriseOS to help sales and production teams work from the same inventory records. In the demo, you can switch between seven roles, reserve parts and follow an order through dispatch and GST billing.
+How many chairs can a factory promise a customer today? With 950 casters in stock, 50 reserved and five needed per chair, there are enough casters for 180 more chairs. I built EnterpriseOS to connect purchasing, inventory, production, sales and GST billing. In the demo, you can switch between seven staff roles, import a catalogue, reserve parts and dispatch a customer order.
 
 `Next.js` `TypeScript` `FastAPI` `SQLite` `PostgreSQL` · [Try the live demo ↗](https://enterpriseos-mk.vercel.app/)
 
