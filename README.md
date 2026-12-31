@@ -1,4 +1,4 @@
-<a href="https://mohammed-kashimji.vercel.app/"><img src="./assets/coast.svg" width="100%" alt="Mohammed Kashimji · AI and Machine Learning student · Bhatkal, India · Class of 2027"></a>
+<a href="https://mohammed-kashimji.vercel.app/"><img src="./assets/cortex.svg" width="100%" alt="Mohammed Kashimji · AI and Machine Learning student · Bhatkal, India · Class of 2027"></a>
 
 <p align="center"><a href="https://mohammed-kashimji.vercel.app/"><img src="./assets/portfolio.svg" width="32%" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/mohammedkashimji/"><img src="./assets/linkedin.svg" width="32%" alt="LinkedIn"></a> <a href="mailto:mohammedkashimji22@gmail.com"><img src="./assets/email.svg" width="32%" alt="Email Mohammed"></a></p>
 
@@ -8,7 +8,7 @@ I’m a final-year **Computer Science (AI & ML)** student at Anjuman Institute o
 
 I’m looking for **internships and graduate roles** in applied AI and software engineering. [View my résumé ↗](https://mohammed-kashimji.vercel.app/Mohammed-Kashimji.pdf)
 
-### [Try my projects in your browser ↗](https://mohammedkashimji1.github.io/projects/)
+### [![Try my projects in your browser ↗](./assets/wave.svg)](https://mohammedkashimji1.github.io/projects/)
 
 | Live demo | What to try |
 | --- | --- |
@@ -27,7 +27,7 @@ I’m looking for **internships and graduate roles** in applied AI and software 
 
 <a href="https://github.com/mohammedkashimji1#js-contribution-activity-description"><img width="100%" src="https://streak-stats.demolab.com/?user=mohammedkashimji1&amp;background=F7F8FB&amp;border=D4D9E2&amp;stroke=D4D9E2&amp;ring=244EFF&amp;fire=244EFF&amp;currStreakNum=0B101D&amp;sideNums=0B101D&amp;currStreakLabel=1B46ED&amp;sideLabels=0B101D&amp;dates=485064&amp;border_radius=14&amp;card_width=850&amp;card_height=190" alt="Current and longest GitHub contribution streaks in days, and total contributions"></a>
 
-### Selected work
+### ![Selected work](./assets/knot.svg)
 
 <a href="https://github.com/mohammedkashimji1/Cognistream/tree/jawwad/cognistream"><img src="./assets/lecture.svg" width="100%" alt="CogniStream · An animated lecture player with a neural network and a Help me understand prompt"></a>
 
